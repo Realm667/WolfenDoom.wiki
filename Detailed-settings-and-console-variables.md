@@ -1,0 +1,3 @@
+In addition to [standard GZDoom settings](https://zdoom.org/wiki/CVARs), our team has added many more console variables to change Blade of Agony's behaviour. These are defined in [CVARINFO](https://github.com/Realm667/WolfenDoom/blob/master/cvarinfo.txt) and have self-descriptive names, mostly starting with a ```boa_``` prefix. If you are interested in the functionality of a specific CVAR, you can search the WolfenDoom repository for its name.
+
+For example, a search on ```boa_flinchamount``` CVAR returns three instances: one of them is the CVARINFO itself, the second is a MENUDEF submenu from where the CVAR can be changed in-game, and the third is an ACS script source which controls the player flinching on being hit with a bullet.
