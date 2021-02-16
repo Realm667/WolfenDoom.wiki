@@ -10,11 +10,11 @@ Good luck!
 ---
 Addons and load order
 
-Detailed settings and console variables
+[Detailed settings and console variables](https://github.com/Realm667/WolfenDoom/wiki/Detailed-settings-and-console-variables)
 
-Paper texts and in-game pop-up menus
+[Paper texts and in-game pop-up menus](https://github.com/Realm667/WolfenDoom/wiki/Paper-texts-and-in-game-pop-up-menus)
 
-Radio messages and dialogues
+[Radio messages and dialogues](https://github.com/Realm667/WolfenDoom/wiki/Radio-messages-and-dialogues)
 
 Non-player characters
 - Base and Nazi classes
@@ -30,9 +30,7 @@ Player
 - Disguises and stealth system
 - Morphs: tanks and Billy Blaze
 
-Decorations
-- Special effects
-- Effect handler
+[Effects and EffectsManager](https://github.com/Realm667/WolfenDoom/wiki/Effects-and-EffectsManager)
 
 Maps
 - Skyboxes
@@ -47,7 +45,7 @@ Resources
 - Fonts
 - 3D models
 - Shaders
-- Translations
+- [Translations](https://github.com/Realm667/WolfenDoom/wiki/Translations)
 - Special lumps
 - Maintaining the archive
 
