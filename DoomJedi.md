@@ -1,4 +1,5 @@
 [Nickname](https://www.moddb.com/members/doomjedi/mods) of Maxim Genis, BoA spriter, who made most of the hires enemies, NPCs, bosses, scenery and items in BoA. Also responsible for some Easter Eggs and intermission pics.
+Joined BoA project in April 2016.
 
 Born in Ukraine in 1978, Maxim immigrated to Israel at age 12, when he began inventing card and board games long before his first computer. 
 During the 90s he became a fan of video games and early 3D shooters, with their pixelated charm. 
