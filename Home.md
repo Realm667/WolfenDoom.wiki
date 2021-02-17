@@ -42,6 +42,7 @@ Maps
 
 Resources
 - Sprites
+- [[Art Tools]]
 - Fonts
 - 3D models
 - Shaders
