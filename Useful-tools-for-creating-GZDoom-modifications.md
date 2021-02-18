@@ -29,6 +29,10 @@ Nice pixel art tool that supports layers and transparency, was used to make miss
 
 Simple but powerful free image editor used for reducing color count in sprites (to match retro look better) and to do batch file conversions.
 
+* [Aseprite](https://www.aseprite.org/)
+
+One of the best pixel art tools for retro modding/pixel art, the only downside - it's not free.
+
 * [GIMP](https://www.gimp.org/)
 
 Very powerful all-purpose image editing tool. Useful for 'professionally' editing sprites and textures, but it tends to have performance issues with lots of opened images, even when they are small.
