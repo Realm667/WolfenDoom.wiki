@@ -21,6 +21,10 @@ Small and fast 8-bit recoloring tool used in Wolf3D modding that predates simila
 Tool used in Wolf3D modding mainly for 8-bit (or to 8-bit) palette conversion.
 For example - many BoA enemies used ["Hexen"](https://en.wikipedia.org/wiki/Hexen:_Beyond_Heretic) palette (before being converted to true color), but to match Soviet uniform greens we had to use ["Operation Bodycount"](https://en.wikipedia.org/wiki/Operation_Body_Count) palette.
 
+* [PixelFormer](http://www.qualibyte.com/pixelformer/download.html)
+
+Nice pixel art tool that supports layers and transparency, was used to make missing font letters.
+
 * [XNView](https://www.xnview.com/en/xnviewmp/#downloads)
 
 Simple but powerful free image editor used for reducing color count in sprites (to match retro look better) and to do batch file conversions.
@@ -67,6 +71,6 @@ Archive editor for Doom and other 90's games. Was not too useful for Blade of Ag
 
 ## Team members' Toolboxes
 
-* [[DoomJedi]]: Paint XP, RotSprite, ScalerTest, RecolorBMP, SpriteMaker, XNView
+* [[DoomJedi]]: Paint XP, RotSprite, ScalerTest, RecolorBMP, SpriteMaker, XNView, PixelFormer
 
 * N00b: GIMP, Paint.NET, UDB, Audacity, OBS, Avidemux, SLADE 3
