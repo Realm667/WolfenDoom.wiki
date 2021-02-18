@@ -63,7 +63,7 @@ Simple video editing software, useful for e. g. cutting unnecessary gameplay vid
 
 * [SLADE 3](https://slade.mancubus.net/index.php?page=downloads)
 
-Archive editor for Doom and other 90's games. Was not too useful for Blade of Agony in its late development stages, but
+Archive editor for Doom and other 90's games. Was not too useful for Blade of Agony in its late development stages, but quite convenient for at the very least adding offsets to images in a directory.
 
 ## Team members' Toolboxes
 
