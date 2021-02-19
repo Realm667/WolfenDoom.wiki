@@ -1,4 +1,4 @@
-## Art tools
+## Graphical art tools
 
 * [MS-Paint (XP version)](https://softfamous.com/paint-xp/)
 
@@ -41,6 +41,10 @@ Very powerful all-purpose image editing tool. Useful for 'professionally' editin
 
 Quite a simple program, but it supports translucency, layers and loading multiple files at once, and does not suffer from so much overhead as GIMP when doing so. It is quite convenient to draw missing font characters.
 
+* [ZFontConverter](https://github.com/Talon1024/ZFontConverter)
+
+Talon1024, please write something about it here :-)
+
 ## Map Editors
 
 * [UDB](https://devbuilds.drdteam.org/ultimatedoombuilder/)
@@ -52,8 +56,6 @@ A map editor from the Doom Builder family. It has lots of features, and gets qui
 * [Audacity](https://www.audacityteam.org/)
 
 Powerful tool to work with various sound and music formats.
-
-* [ZFontConverter](https://github.com/Talon1024/ZFontConverter)
 
 ## 3D model editors
 
