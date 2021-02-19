@@ -8,7 +8,7 @@ Good luck!
 
 ## Contents (outline, incomplete)
 
-[[Useful tools for creating GZDoom modifications]]
+[[Tools that were useful for creating Blade of Agony]]
 
 Addons and load order
 
